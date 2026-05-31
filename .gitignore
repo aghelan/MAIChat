@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+backend/venv/
+frontend/venv/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Database
+*.db
+backend/maichat.db
+
+# Testing
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
